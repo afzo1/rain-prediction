@@ -1,0 +1,27 @@
+[project]
+name = "rain-prediction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Andrés Felipe Zuluaga Ortiz", email = "andresfelipezo48@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+rain-prediction = "rain_prediction:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "seaborn>=0.13.2",
+]
